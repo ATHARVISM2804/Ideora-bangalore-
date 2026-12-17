@@ -76,10 +76,6 @@ export function Footer() {
 
       <div className="footer__legal">
         <span>© 2026 Ideora Labs. Systems that run live operations.</span>
-        <span className="footer__credit">
-          designed and developed by{' '}
-          <a href="https://velyxlabs.in" target="_blank" rel="noopener noreferrer">velyxlabs</a>
-        </span>
       </div>
 
       {/* Oversized wordmark, clipped by the footer's own edge. Decorative only:

@@ -72,8 +72,6 @@
   flex-wrap: wrap;
   font-size: var(--t-xs);
 }
-.footer__credit { font-family: var(--mono); }
-.footer__credit a { color: var(--accent-deep); font-weight: var(--w-medium); }
 
 .footer__mark {
   overflow: hidden;

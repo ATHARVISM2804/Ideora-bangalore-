@@ -603,8 +603,7 @@
 
   .nav__logo { display: inline-flex; align-items: center; min-height: 2.75rem; }
 
-  .footer__legal a,
-  .footer__credit a { display: inline-block; padding-block: calc((2.75rem - 1.4em) / 2); }
+  .footer__legal a { display: inline-block; padding-block: calc((2.75rem - 1.4em) / 2); }
 }
 
 /* --- Industries index ----------------------------------------------------- */
